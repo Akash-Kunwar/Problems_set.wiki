@@ -2,3 +2,9 @@ Welcome to the Problems_set wiki!
 
 
 1-https://www.geeksforgeeks.org/find-the-smallest-window-in-a-string-containing-all-characters-of-another-string/
+2-https://practice.geeksforgeeks.org/problems/overlapping-intervals4919/1
+3-https://practice.geeksforgeeks.org/problems/maximum-of-all-subarrays-of-size-k3101/1
+4-https://practice.geeksforgeeks.org/problems/triplet-sum-in-array-1587115621/1
+5-https://practice.geeksforgeeks.org/problems/product-array-puzzle0852/1
+6-https://practice.geeksforgeeks.org/problems/subarray-with-0-sum/0
+7-https://practice.geeksforgeeks.org/problems/stickler-theif-1587115621/1
