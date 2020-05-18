@@ -14,3 +14,8 @@ Welcome to the Problems_set wiki!
 6-https://practice.geeksforgeeks.org/problems/subarray-with-0-sum/0
 
 7-https://practice.geeksforgeeks.org/problems/stickler-theif-1587115621/1
+
+8-https://github.com/Akash-Kunwar/Problems_set/blob/master/GCD
+
+9-https://www.geeksforgeeks.org/java-program-for-sieve-of-eratosthenes/
+
