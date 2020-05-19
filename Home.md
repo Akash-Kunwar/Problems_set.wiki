@@ -19,3 +19,4 @@ Welcome to the Problems_set wiki!
 
 9-https://www.geeksforgeeks.org/java-program-for-sieve-of-eratosthenes/
 
+10-https://practice.geeksforgeeks.org/problems/mountain-subarray-problem/1/?track=amazon-arrays&batchId=192
