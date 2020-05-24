@@ -24,3 +24,5 @@ Welcome to the Problems_set wiki!
 11-https://www.codechef.com/LRNDSA04/submit/STACKS --BINARY SEARCH IMPLEMENTATION
 
 12-https://www.hackerrank.com/contests/all-india-contest-by-coding-club-india/challenges/colony-unification/submissions/code/1323801774
+
+13-https://www.codechef.com/LRNDSA07/submit/AMSGAME2
