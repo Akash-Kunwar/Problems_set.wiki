@@ -21,4 +21,6 @@ Welcome to the Problems_set wiki!
 
 10-https://practice.geeksforgeeks.org/problems/mountain-subarray-problem/1/?track=amazon-arrays&batchId=192
 
-11-https://www.codechef.com/LRNDSA04/submit/STACKS --BINARY SEARCH IMPLEMENTAION
+11-https://www.codechef.com/LRNDSA04/submit/STACKS --BINARY SEARCH IMPLEMENTATION
+
+12-https://www.hackerrank.com/contests/all-india-contest-by-coding-club-india/challenges/colony-unification/submissions/code/1323801774
