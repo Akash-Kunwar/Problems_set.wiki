@@ -26,3 +26,6 @@ Welcome to the Problems_set wiki!
 12-https://www.hackerrank.com/contests/all-india-contest-by-coding-club-india/challenges/colony-unification/submissions/code/1323801774
 
 13-https://www.codechef.com/LRNDSA07/submit/AMSGAME2
+
+14-JAVA FAST INPUT OUTPUT__PRIORITY QUEUE IMPLEMENTATION __CUSTOM COMPARATOR_GENERATOR
+https://www.codechef.com/LRNDSA04/submit/LOWSUM
