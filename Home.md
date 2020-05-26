@@ -29,3 +29,6 @@ Welcome to the Problems_set wiki!
 
 14-JAVA FAST INPUT OUTPUT__PRIORITY QUEUE IMPLEMENTATION __CUSTOM COMPARATOR_GENERATOR
 https://www.codechef.com/LRNDSA04/submit/LOWSUM
+
+15-NUMBER OF SUBSTRINGS --
+https://discuss.codechef.com/t/strsub-editorial/10098
