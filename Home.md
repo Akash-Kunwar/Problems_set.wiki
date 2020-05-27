@@ -32,3 +32,6 @@ https://www.codechef.com/LRNDSA04/submit/LOWSUM
 
 15-NUMBER OF SUBSTRINGS --
 https://discuss.codechef.com/t/strsub-editorial/10098
+
+16-Imp Prefix Sum Question-
+https://www.codechef.com/LRNDSA06/submit/BDGFT
