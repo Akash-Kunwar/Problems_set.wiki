@@ -35,3 +35,6 @@ https://discuss.codechef.com/t/strsub-editorial/10098
 
 16-Imp Prefix Sum Question-
 https://www.codechef.com/LRNDSA06/submit/BDGFT
+
+17-N digit numbers with digit sum S
+https://www.interviewbit.com/problems/n-digit-numbers-with-digit-sum-s-/
