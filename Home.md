@@ -38,3 +38,5 @@ https://www.codechef.com/LRNDSA06/submit/BDGFT
 
 17-N digit numbers with digit sum S
 https://www.interviewbit.com/problems/n-digit-numbers-with-digit-sum-s-/
+
+18-java sort using comparator->https://www.interviewbit.com/problems/merge-overlapping-intervals/
